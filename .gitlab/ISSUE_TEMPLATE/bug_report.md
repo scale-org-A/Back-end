@@ -1,0 +1,28 @@
+---
+name: Bug report
+about: Create a report to help us improve
+title: ''
+labels: ''
+assignees: ''
+
+---
+
+## 버그 주제
+
+> 버그 설명.
+
+## 버그 발생 상황
+
+> (가능하면) Given-When-Then 형식 서술.
+> 
+> given: 버그 발생 전 상태
+> 
+> when: 사용자가 취한 행동, 혹은 개발자가 어떤 코드를 개선/추가/삭제 등 했을 때
+> 
+> then: 결과(버그 내용)
+
+## 예상 결과
+
+> 예상했던 정상적인 결과 설명.
+
+## 참고할만한 자료(선택)
